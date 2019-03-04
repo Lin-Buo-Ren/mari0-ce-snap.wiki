@@ -1,6 +1,6 @@
 ## Call for testing: Mari0: Community Edition
 
-I would like to announce a call of testing for the mari0-ce snap.  Mari0: Community Edition is The open-source, community-driven counterpart to Alesan's Entities.
+I would like to announce a call of testing for the mari0-ce snap.  [Mari0: Community Edition](https://github.com/Mari0-CE/Mari0-Community-Edition) is The open-source, community-driven counterpart to Alesan's Entities.
 
 ![Screenshot](https://cdn.staticaly.com/gh/Lin-Buo-Ren/mari0-ce-snap/e8f39125/snap/local/screenshots/main.png)
 
